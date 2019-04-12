@@ -57,18 +57,18 @@ https://qiita.com/mk-tool/items/1c7e4929055bb3b7aeda
 http://ryoichi0102.hatenablog.com/entry/2017/05/11/184143
 ***
 ## Docker + postgres 
-### Docker for Windows で postgres コンテナの Volume マウントを安全にする
-https://qiita.com/megmogmog1965/items/e7cd4500006c3b6b1894
-### Docker PostgreSQLイメージを利用する
-https://qiita.com/kimullaa/items/70eaec61c02d2513e76c
 ### Dockerでつくる開発環境【PostgreSQLコンテナ編】
 http://blog.flup.jp/2016/02/14/devenv_postgresql_with_docker/#PostgreSQL
+### Docker PostgreSQLイメージを利用する
+https://qiita.com/kimullaa/items/70eaec61c02d2513e76c
 ### dockerでPostgreSQLのコンテナ作成と初期化
 https://qiita.com/fukafuka_dev/items/17e655d8369c19affbc3
 ### DockerでPostgreSQL環境を構築する（更新: 2017/6/20）
 https://qiita.com/kurkuru/items/b44653a5fcd1072852c0
 ### サンプルデータ投入済みのPostgreSQL環境をDockerを使って作成する
 https://tadaken3.hatenablog.jp/entry/create-postgresql-sampledata
+### Docker for Windows で postgres コンテナの Volume マウントを安全にする
+https://qiita.com/megmogmog1965/items/e7cd4500006c3b6b1894
 ***
 ## その他情報
 ### DockerImageをDockerHubに登録の仕方
