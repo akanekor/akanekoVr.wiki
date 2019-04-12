@@ -21,7 +21,7 @@ https://www.memotansu.jp/docker/692/
 ## Dockerイメージ
 ### Dockerイメージとは?【Docker解説】
 https://student-engineer.net/docker-image/
-## Dockerでコンテナ作成/起動/停止/自分用Image作成
+### Dockerでコンテナ作成/起動/停止/自分用Image作成
 https://qiita.com/tomy103rider/items/bf4042ad2082a23f393b
 ### Dockerの作業済みコンテナからイメージを作って移植を楽にする
 https://qiita.com/tubone/items/a3bad04abf4c700cae3d
@@ -32,7 +32,7 @@ https://qiita.com/tubone/items/a3bad04abf4c700cae3d
 https://qiita.com/74th/items/41393f506d223850f2c3
 ### Data Volume と Data Volume Container
 https://qiita.com/sokutou-metsu/items/b83b275198fc9594f5a4
-## Dockerのまとめ - コンテナとボリューム編
+### Dockerのまとめ - コンテナとボリューム編
 https://qiita.com/kompiro/items/7474b2ca6efeeb0df80f#ボリュームの作り方
 ### コンテナでデータを管理
 http://docs.docker.jp/engine/userguide/dockervolumes.html#id8
@@ -66,7 +66,7 @@ https://qiita.com/TsutomuNakamura/items/7e90e5efb36601c5bc8a
 https://qiita.com/wasanx25/items/d47caf37b79e855af95f
 ### Docker-Compose の変数定義について
 https://qiita.com/kimullaa/items/f556431b8103e686f356
-## docker-compose.ymlの書き方について解説してみた
+### docker-compose.ymlの書き方について解説してみた
 https://qiita.com/yuta-ushijima/items/d3d98177e1b28f736f04
 ### ★★docker-composeでmysql & postgreSQL をサクッと起動★★
 https://qiita.com/astrsk_hori/items/1e683a7a2f2b7189cb6e
@@ -76,7 +76,7 @@ https://qiita.com/mk-tool/items/1c7e4929055bb3b7aeda
 http://ryoichi0102.hatenablog.com/entry/2017/05/11/184143
 
 ***
-##
+## その他情報
 ### DockerImageをDockerHubに登録の仕方
 https://qiita.com/kon_yu/items/7c40f4dfbd1cce006ce7
 ### 効率的に安全な Dockerfile を作るには
