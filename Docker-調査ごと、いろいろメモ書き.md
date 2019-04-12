@@ -4,7 +4,6 @@
 https://cloud.docker.com/repository/docker/akaneko/r400volume/general
 ### 自分用 Docker Hub レジストリ
 http://docs.docker.jp/docker-hub/repos.html
-
 ***
 ## 【Docker入門】
 https://student-engineer.net/docker/
@@ -16,7 +15,6 @@ https://qiita.com/nimusukeroku/items/72bc48a8569a954c7aa2
 https://qiita.com/noralife/items/18301143c20cc5172c56
 ### docker pullコマンドの使い方
 https://www.memotansu.jp/docker/692/
-
 ***
 ## Dockerイメージ
 ### Dockerイメージとは?【Docker解説】
@@ -25,7 +23,6 @@ https://student-engineer.net/docker-image/
 https://qiita.com/tomy103rider/items/bf4042ad2082a23f393b
 ### Dockerの作業済みコンテナからイメージを作って移植を楽にする
 https://qiita.com/tubone/items/a3bad04abf4c700cae3d
-
 ***
 ## dockerのデータボリューム
 ### dockerのデータボリュームとそのバックアップ方法
@@ -38,22 +35,6 @@ https://qiita.com/kompiro/items/7474b2ca6efeeb0df80f#ボリュームの作り方
 http://docs.docker.jp/engine/userguide/dockervolumes.html#id8
 ### DockerのVolume機能について実験してみたことをまとめます
 https://qiita.com/namutaka/items/f6a574f75f0997a1bb1d
-
-***
-## Docker + postgres 
-### Docker for Windows で postgres コンテナの Volume マウントを安全にする
-https://qiita.com/megmogmog1965/items/e7cd4500006c3b6b1894
-### Docker PostgreSQLイメージを利用する
-https://qiita.com/kimullaa/items/70eaec61c02d2513e76c
-### Dockerでつくる開発環境【PostgreSQLコンテナ編】
-http://blog.flup.jp/2016/02/14/devenv_postgresql_with_docker/#PostgreSQL
-### dockerでPostgreSQLのコンテナ作成と初期化
-https://qiita.com/fukafuka_dev/items/17e655d8369c19affbc3
-### DockerでPostgreSQL環境を構築する（更新: 2017/6/20）
-https://qiita.com/kurkuru/items/b44653a5fcd1072852c0
-### サンプルデータ投入済みのPostgreSQL環境をDockerを使って作成する
-https://tadaken3.hatenablog.jp/entry/create-postgresql-sampledata
-
 ***
 ## Docker Compose
 ### Docker Compose 概要
@@ -74,7 +55,20 @@ https://qiita.com/astrsk_hori/items/1e683a7a2f2b7189cb6e
 https://qiita.com/mk-tool/items/1c7e4929055bb3b7aeda
 ### docker-compose.ymlで指定したDockerfile内のADD/COPYが効かない
 http://ryoichi0102.hatenablog.com/entry/2017/05/11/184143
-
+***
+## Docker + postgres 
+### Docker for Windows で postgres コンテナの Volume マウントを安全にする
+https://qiita.com/megmogmog1965/items/e7cd4500006c3b6b1894
+### Docker PostgreSQLイメージを利用する
+https://qiita.com/kimullaa/items/70eaec61c02d2513e76c
+### Dockerでつくる開発環境【PostgreSQLコンテナ編】
+http://blog.flup.jp/2016/02/14/devenv_postgresql_with_docker/#PostgreSQL
+### dockerでPostgreSQLのコンテナ作成と初期化
+https://qiita.com/fukafuka_dev/items/17e655d8369c19affbc3
+### DockerでPostgreSQL環境を構築する（更新: 2017/6/20）
+https://qiita.com/kurkuru/items/b44653a5fcd1072852c0
+### サンプルデータ投入済みのPostgreSQL環境をDockerを使って作成する
+https://tadaken3.hatenablog.jp/entry/create-postgresql-sampledata
 ***
 ## その他情報
 ### DockerImageをDockerHubに登録の仕方
@@ -85,7 +79,6 @@ https://qiita.com/pottava/items/452bf80e334bc1fee69a
 https://qiita.com/bunty/items/04c3bdd93ac3520c53eb
 ### docker-compose でとりあえずのローカル環境用 MySQL サーバを立ち上げる
 https://blog.mookjp.io/blog-ja/set-up-mysql-server-for-local-development-environment-with-docker-compose/
-
 ***
 ## 問題、トラブル解決系
 ### DockerでMySQL/PostgreSQLの初期データが生成されないときに確認すること
