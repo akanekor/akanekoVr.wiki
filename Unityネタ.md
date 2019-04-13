@@ -40,6 +40,10 @@ http://baba-s.hatenablog.com/entry/2018/09/18/190000
 https://loumo.jp/wp/archive/20131115085810/
 
 
+### Unityで作成のアプリにWebSocketを用いる
+https://qiita.com/Mizuki901/items/fe97b534e264ef4026b7
+
+
 ### UnityのiOS 64bitビルド
 https://qiita.com/dsgarage/items/3f1483b19ac0feab4473
 
