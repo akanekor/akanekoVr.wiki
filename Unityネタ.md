@@ -4,6 +4,8 @@ https://operate.dashboard.unity3d.com/organizations/15668162313776/overview/reve
 ### ARKit 2.0の何が凄いのか
 https://qiita.com/k-boy/items/d935b76fed67e11b9fb2
 
+ARKit2のUnityサンプルを実機で使用する方法
+https://xr-hub.com/archives/2831
 
 ### 【Xcode】誰でもわかるiPhone実機テストの設定手順まとめ【エラーも紹介】
 https://tech.pjin.jp/blog/2016/03/25/【xcode】誰でもわかるiphone実機テストの設定手順まとめ/
