@@ -29,8 +29,9 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=136381&start=25
 ### PiCam + UV4L driver not loading
 https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=79422&sid=4b8844d8ee224b516565201884838d74#p563425
 
+### OpenCVでRaspberry Piから画像を転送する
+http://kivantium.hateblo.jp/entry/2015/02/24/204924
 
-
-
-
+### websocketでRaspberryPiからwindowsPCに画像を送る(Python)
+http://weekendproject9.hatenablog.com/entry/2017/11/11/180920
 
