@@ -1,11 +1,36 @@
 ### ラズベリーパイ用OS Raspbianのバージョンの調べ方と歴代バージョンについて
 https://www.fabshop.jp/ラズベリーパイ用os-raspbianのバージョンの調べ方と歴代/
+https://www.checksite.jp/raspbian-version-check/
+
 
 ### uv4l
 https://www.linux-projects.org/uv4l/installation/
 
+### Raspberry Pi 3で動画の配信
+http://total-fit.net/cat1/raspi-video.html
+
+### uv4l-webrtc とは
+https://qiita.com/t_furu/items/d31dfa5e4c0881383ea5
+
+ラズパイでWebRTC ヾ(*´∀｀*)ﾉｷｬｯｷｬ uv4l-webrtc 軽くハックしてみたよ！
+https://www.slideshare.net/KensakuKOMATSU/webrtc-uv4lwebrtc
+
 ### Raspberry Pi3にuv4l-webrtcをインストールして接続してみる。
 https://qiita.com/t_furu/items/d31dfa5e4c0881383ea5
+
+### Using the UV4L driver to stream video from the raspberry pi camera to android phone
+https://raspberrypi.stackexchange.com/questions/22372/using-the-uv4l-driver-to-stream-video-from-the-raspberry-pi-camera-to-android-ph
+
+### ERROR WHILE LOADING SHARED LIBRARIES: LIBRASPICAM.SO.0.1
+https://sysprogs.com/w/forums/topic/error-while-loading-shared-libraries-libraspicam-so-0-1/
+### PHP/Bootstrap Web Interface for the Pi Camera
+https://www.raspberrypi.org/forums/viewtopic.php?t=136381&start=25
+
+### PiCam + UV4L driver not loading
+https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=79422&sid=4b8844d8ee224b516565201884838d74#p563425
+
+
+
 
 
 
