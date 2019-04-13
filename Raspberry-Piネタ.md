@@ -35,3 +35,10 @@ http://kivantium.hateblo.jp/entry/2015/02/24/204924
 ### websocketでRaspberryPiからwindowsPCに画像を送る(Python)
 http://weekendproject9.hatenablog.com/entry/2017/11/11/180920
 
+### RaspBerryPiでラジコンをつくる(11)：socket.ioをFlaskで実装する
+https://www.tohuandkonsome.site/entry/2017/07/20/230249
+
+### ミニドローンをRaspberry Piと接続してLeap Motionで飛ばす
+https://qiita.com/jyuko/items/cd39d93146fd392c8be3
+
+
