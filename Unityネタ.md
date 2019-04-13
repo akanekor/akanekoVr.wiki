@@ -1,6 +1,9 @@
 
 https://operate.dashboard.unity3d.com/organizations/15668162313776/overview/revenue
 
+### 【Unity】ARKit 2 で、複数人同時 AR をやる
+https://techblog.kayac.com/unity_advent_calendar_2018_02_arkit-2-multi-play
+
 ### ARKit 2.0の何が凄いのか
 https://qiita.com/k-boy/items/d935b76fed67e11b9fb2
 
