@@ -13,10 +13,10 @@ https://qiita.com/t_furu/items/d31dfa5e4c0881383ea5
 https://www.slideshare.net/KensakuKOMATSU/webrtc-uv4lwebrtc
 
 
-### Raspberry Pi Zero W カメラ映像をリアルタイムでストリーミングする方法
+### ★★★Raspberry Pi Zero W カメラ映像をリアルタイムでストリーミングする方法
 https://robopara.co.jp/raspberry-pi-zero-w-カメラ映像をリアルタイムでストリーミング/
 
-### ラズベリーパイ 3(RASPBERRY PI 3 MODEL B)はっちゃけ奮闘記 WEBRTC(UV4L)編|Life is short
+### ★★★ラズベリーパイ 3(RASPBERRY PI 3 MODEL B)はっちゃけ奮闘記 WEBRTC(UV4L)編|Life is short
 https://www.life-is-short.click/hobbies/rasb_pi/raspb_funto_uv4l/
 
 
