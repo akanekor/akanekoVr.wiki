@@ -19,6 +19,9 @@ https://robopara.co.jp/raspberry-pi-zero-w-カメラ映像をリアルタイム�
 ### ★★★ラズベリーパイ 3(RASPBERRY PI 3 MODEL B)はっちゃけ奮闘記 WEBRTC(UV4L)編|Life is short
 https://www.life-is-short.click/hobbies/rasb_pi/raspb_funto_uv4l/
 
+### UV４L設定
+http://yueno.net/xoops/modules/xpwiki/?PC%2FRaspberryPi%2Fカメラ%2FUV4LとWEBサーバー
+
 
 ### Raspberry Pi3にuv4l-webrtcをインストールして接続してみる。
 https://qiita.com/t_furu/items/d31dfa5e4c0881383ea5
