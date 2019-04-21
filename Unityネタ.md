@@ -1,7 +1,7 @@
 
 https://operate.dashboard.unity3d.com/organizations/15668162313776/overview/revenue
 
-##arkit 置いた場所（ローカル）
+## arkit 置いた場所（ローカル）
 /Users/akaneko/unity-arkit-plugin
 
 ## ARKit 2.0
