@@ -1,5 +1,9 @@
 
 https://operate.dashboard.unity3d.com/organizations/15668162313776/overview/revenue
+
+##arkit 置いた場所（ローカル）
+/Users/akaneko/unity-arkit-plugin
+
 ## ARKit 2.0
 ### ARKit 2.0の何が凄いのか
 https://qiita.com/k-boy/items/d935b76fed67e11b9fb2
