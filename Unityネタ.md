@@ -17,6 +17,9 @@ http://bril-tech.blogspot.com/2016/11/hololens-spatialmapping.html
 ### 【Unity】ARKit 2 で、複数人同時 AR をやる
 https://techblog.kayac.com/unity_advent_calendar_2018_02_arkit-2-multi-play
 
+### Voforia  
+http://nn-hokuson.hatenablog.com/entry/2018/08/28/192028
+
 
 ## Unity基礎知識
 ### 【Xcode】誰でもわかるiPhone実機テストの設定手順まとめ【エラーも紹介】
