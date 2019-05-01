@@ -7,6 +7,9 @@ https://docs.microsoft.com/ja-jp/azure/iot-hub/iot-hub-raspberry-pi-web-simulato
 ### mjpeg-streamer+ipcam-view 
 https://qiita.com/xeno1991/items/e32e52c688d969d182e2
 
+##
+http://192.168.12.16:8080/stream_simple.html
+
 ## -------------------------------------
 
 ### uv4l
