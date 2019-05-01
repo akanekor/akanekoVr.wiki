@@ -3,6 +3,12 @@ https://docs.microsoft.com/ja-jp/azure/iot-hub/iot-hub-raspberry-pi-web-simulato
 
 ## 動画配信
 
+## 最終的にこちらのソフトを採用
+### mjpeg-streamer+ipcam-view 
+https://qiita.com/xeno1991/items/e32e52c688d969d182e2
+
+
+
 ### uv4l
 https://www.linux-projects.org/uv4l/installation/
 
