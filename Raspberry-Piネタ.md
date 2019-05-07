@@ -67,3 +67,5 @@ https://qiita.com/jyuko/items/cd39d93146fd392c8be3
 https://www.fabshop.jp/ラズベリーパイ用os-raspbianのバージョンの調べ方と歴代/
 https://www.checksite.jp/raspbian-version-check/
 
+## ラズパイにBluetooth 接続
+https://namedpython.hatenablog.com/entry/2017/04/15/121524
